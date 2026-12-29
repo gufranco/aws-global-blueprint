@@ -25,8 +25,8 @@ updates:
           - "*"
     ignore:
       - dependency-name: typescript
-        versions:
-          - "7.0.x"
+        update-types:
+          - version-update:semver-major
 
   - package-ecosystem: docker
     directories:
